@@ -2,7 +2,15 @@
   "users": [
     {
       "username": "admin",
-      "password": "123456"
+      "password": "@123456"
+    },
+    {
+      "username": "Han_zhi_yi",
+      "password": "guoguo323"
+    },
+    {
+      "username": "visitor",
+      "password": "@1qaz1qaz"
     }
   ]
 }
