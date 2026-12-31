@@ -1,11 +1,17 @@
 {
   "files": [
     {
+      "type": "folder",
+      "name": "韩知宜",
+      "path": "韩知宜",
+      "desc": "受密码保护的文件夹，打开需输入专用密码"
+    },
+    {
       "name": "内部资料.txt",
       "path": "internal.txt",
       "size": "1 KB",
       "updated": "2026-12-26",
-      "desc": "登录后可见"
+      "desc": "登录后可见，私有区普通文件"
     }
   ]
 }
